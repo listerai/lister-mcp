@@ -1,0 +1,11 @@
+{
+  "name": "lister",
+  "version": "1.0.1",
+  "description": "Top 10 rankings of software, AI tools and agencies, with a verdict on every company.",
+  "mcpServers": {
+    "lister": {
+      "httpUrl": "https://www.lister.ai/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
