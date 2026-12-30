@@ -1,5 +1,7 @@
 # Lister MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-listerai-lister-mcp-a0141454/badge.svg)](https://www.tensorblock.co/mcp/servers/github-listerai-lister-mcp-a0141454)
+
 Top 10 rankings of software, AI tools and agencies, with a verdict on every company.
 
 - **Address:** `https://www.lister.ai/api/mcp`
